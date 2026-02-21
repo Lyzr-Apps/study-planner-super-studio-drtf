@@ -1,0 +1,108 @@
+{
+  "agent_name": "Study Plan Coordinator",
+  "agent_id": "69995c6e1b86f70befdb22e1",
+  "description": "Coordinates schedule optimization and calendar syncing, aggregates results into a complete actionable study plan for student entrepreneurs.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "daily_schedule": [
+      {
+        "start_time": "string",
+        "end_time": "string",
+        "task": "string",
+        "course": "string",
+        "priority": "string",
+        "type": "string",
+        "duration_minutes": "number"
+      }
+    ],
+    "weekly_overview": [
+      {
+        "day": "string",
+        "blocks": [
+          {
+            "start_time": "string",
+            "end_time": "string",
+            "task": "string",
+            "course": "string",
+            "priority": "string",
+            "type": "string",
+            "duration_minutes": "number"
+          }
+        ]
+      }
+    ],
+    "deadlines": [
+      {
+        "title": "string",
+        "course": "string",
+        "due_date": "string",
+        "type": "string",
+        "priority": "string",
+        "days_remaining": "number"
+      }
+    ],
+    "weekly_balance": {
+      "study_percentage": "number",
+      "business_percentage": "number",
+      "break_percentage": "number"
+    },
+    "calendar_sync": {
+      "total_events_created": "number",
+      "conflicts_found": "number",
+      "sync_status": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "daily_schedule": [
+      {
+        "start_time": "sample string",
+        "end_time": "sample string",
+        "task": "sample string",
+        "course": "sample string",
+        "priority": "sample string",
+        "type": "sample string",
+        "duration_minutes": 0
+      }
+    ],
+    "weekly_overview": [
+      {
+        "day": "sample string",
+        "blocks": [
+          {
+            "start_time": "sample string",
+            "end_time": "sample string",
+            "task": "sample string",
+            "course": "sample string",
+            "priority": "sample string",
+            "type": "sample string",
+            "duration_minutes": 0
+          }
+        ]
+      }
+    ],
+    "deadlines": [
+      {
+        "title": "sample string",
+        "course": "sample string",
+        "due_date": "sample string",
+        "type": "sample string",
+        "priority": "sample string",
+        "days_remaining": 0
+      }
+    ],
+    "weekly_balance": {
+      "study_percentage": 0,
+      "business_percentage": 0,
+      "break_percentage": 0
+    },
+    "calendar_sync": {
+      "total_events_created": 0,
+      "conflicts_found": 0,
+      "sync_status": "sample string"
+    },
+    "summary": "sample string"
+  }
+}

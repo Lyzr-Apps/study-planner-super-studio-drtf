@@ -1,0 +1,21 @@
+{
+  "agent_name": "Calendar Sync Agent",
+  "agent_id": "69995c56bdf6b4ca4c1beda5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "synced_events": [
+      {
+        "event_title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "status": "string",
+        "calendar_event_id": "string"
+      }
+    ],
+    "sync_summary": "string",
+    "total_events_created": "number",
+    "conflicts_found": "number"
+  }
+}

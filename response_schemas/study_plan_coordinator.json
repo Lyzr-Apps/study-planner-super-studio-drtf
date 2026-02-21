@@ -1,0 +1,57 @@
+{
+  "agent_name": "Study Plan Coordinator",
+  "agent_id": "69995c6e1b86f70befdb22e1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "daily_schedule": [
+      {
+        "start_time": "string",
+        "end_time": "string",
+        "task": "string",
+        "course": "string",
+        "priority": "string",
+        "type": "string",
+        "duration_minutes": "number"
+      }
+    ],
+    "weekly_overview": [
+      {
+        "day": "string",
+        "blocks": [
+          {
+            "start_time": "string",
+            "end_time": "string",
+            "task": "string",
+            "course": "string",
+            "priority": "string",
+            "type": "string",
+            "duration_minutes": "number"
+          }
+        ]
+      }
+    ],
+    "deadlines": [
+      {
+        "title": "string",
+        "course": "string",
+        "due_date": "string",
+        "type": "string",
+        "priority": "string",
+        "days_remaining": "number"
+      }
+    ],
+    "weekly_balance": {
+      "study_percentage": "number",
+      "business_percentage": "number",
+      "break_percentage": "number"
+    },
+    "calendar_sync": {
+      "total_events_created": "number",
+      "conflicts_found": "number",
+      "sync_status": "string"
+    },
+    "summary": "string"
+  }
+}

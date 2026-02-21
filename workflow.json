@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Student Profile & Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Study Plan Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "69995c6e1b86f70befdb22e1"
+    },
+    {
+      "id": "optimizer_agent",
+      "type": "Agent",
+      "label": "Schedule Optimizer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995c35a63b170a3b816ff1"
+    },
+    {
+      "id": "calendar_agent",
+      "type": "Agent",
+      "label": "Calendar Sync Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995c56bdf6b4ca4c1beda5"
+    },
+    {
+      "id": "chat_agent",
+      "type": "Agent",
+      "label": "Planner Chat Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995c570ab3a50ca24853b7"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Study Plan Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "optimizer_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "calendar_agent"
+    },
+    {
+      "source": "optimizer_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "calendar_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "input_node",
+      "target": "chat_agent"
+    }
+  ]
+}

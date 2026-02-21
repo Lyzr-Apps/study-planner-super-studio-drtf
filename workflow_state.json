@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "schedule_optimizer_agent": {
+      "agent_id": "69995c35a63b170a3b816ff1",
+      "name": "Schedule Optimizer Agent"
+    },
+    "calendar_sync_agent": {
+      "agent_id": "69995c56bdf6b4ca4c1beda5",
+      "name": "Calendar Sync Agent"
+    },
+    "study_plan_coordinator": {
+      "agent_id": "69995c6e1b86f70befdb22e1",
+      "name": "Study Plan Coordinator"
+    },
+    "planner_chat_agent": {
+      "agent_id": "69995c570ab3a50ca24853b7",
+      "name": "Planner Chat Agent"
+    }
+  }
+}
